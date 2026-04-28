@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mantovisk Associação de Advogados — Escritório premium de advocacia com atuação em Direito Trabalhista, Previdenciário, Civil, Empresarial, Imobiliário, do Consumidor, de Família e Criminal. Atendimento em todo Brasil.">
+  <meta name="keywords" content="advogado, advocacia, direito trabalhista, direito previdenciário, Mantovisk, escritório de advocacia">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Mantovisk Associação de Advogados — Excelência Jurídica">
+  <meta property="og:description" content="Escritório de advocacia premium com mais de 15 anos de excelência no direito brasileiro.">
+  <meta property="og:type" content="website">
+  <title>Mantovisk Associação de Advogados — Excelência Jurídica</title>
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Mantovisk Associação de Advogados",
+    "description": "Escritório de advocacia premium com expertise em diversas áreas do direito brasileiro.",
+    "url": "https://www.mantovisk.adv.br",
+    "telephone": "+55-92-99999-9999",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Djalma Batista, 1000 - Sala 1201",
+      "addressLocality": "Manaus",
+      "addressRegion": "AM",
+      "postalCode": "69050-010",
+      "addressCountry": "BR"
+    },
+    "openingHours": "Mo-Fr 08:00-18:00",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23C6A96B'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-size='20' fill='%230F0F0F' font-weight='bold'>M</text></svg>">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="navbar-brand">
+    <div class="brand-icon"><i data-lucide="scale"></i></div>
+    <div class="brand-text">
+      <span class="brand-name">Mantovisk</span>
+      <span class="brand-subtitle">Associação de Advogados</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+    <li class="nav-item"><a href="sobre.html" class="nav-link">O Escritório</a></li>
+    <li class="nav-item" style="position:relative">
+      <a href="#" class="nav-link">Áreas de Atuação <span class="chevron">▾</span></a>
+      <div class="dropdown">
+        <a href="areas/trabalhista.html"><span class="dot"></span>Direito Trabalhista</a>
+        <a href="areas/previdenciario.html"><span class="dot"></span>Direito Previdenciário</a>
+        <a href="areas/civil.html"><span class="dot"></span>Direito Civil</a>
+        <a href="areas/empresarial.html"><span class="dot"></span>Direito Empresarial</a>
+        <a href="areas/imobiliario.html"><span class="dot"></span>Direito Imobiliário</a>
+        <a href="areas/consumidor.html"><span class="dot"></span>Direito do Consumidor</a>
+        <a href="areas/familia.html"><span class="dot"></span>Direito de Família</a>
+        <a href="areas/criminal.html"><span class="dot"></span>Direito Criminal</a>
+      </div>
+    </li>
+    <li class="nav-item"><a href="equipe.html" class="nav-link">Equipe</a></li>
+    <li class="nav-item"><a href="resultados.html" class="nav-link">Resultados</a></li>
+    <li class="nav-item"><a href="blog.html" class="nav-link">Conteúdos</a></li>
+    <li class="nav-item"><a href="contato.html" class="nav-link">Contato</a></li>
+  </ul>
+
+  <div class="nav-cta">
+    <a href="consulta.html" class="btn btn-gold">Agendar Consulta</a>
+  </div>
+
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="sobre.html" class="mobile-nav-link">O Escritório</a>
+  <div class="mobile-nav-link mobile-areas-toggle" style="display:flex;justify-content:space-between;cursor:pointer;">
+    Áreas de Atuação <span>▾</span>
+  </div>
+  <div class="mobile-areas">
+    <a href="areas/trabalhista.html"><span>›</span> Direito Trabalhista</a>
+    <a href="areas/previdenciario.html"><span>›</span> Direito Previdenciário</a>
+    <a href="areas/civil.html"><span>›</span> Direito Civil</a>
+    <a href="areas/empresarial.html"><span>›</span> Direito Empresarial</a>
+    <a href="areas/imobiliario.html"><span>›</span> Direito Imobiliário</a>
+    <a href="areas/consumidor.html"><span>›</span> Direito do Consumidor</a>
+    <a href="areas/familia.html"><span>›</span> Direito de Família</a>
+    <a href="areas/criminal.html"><span>›</span> Direito Criminal</a>
+  </div>
+  <a href="equipe.html" class="mobile-nav-link">Equipe</a>
+  <a href="resultados.html" class="mobile-nav-link">Resultados</a>
+  <a href="blog.html" class="mobile-nav-link">Conteúdos</a>
+  <a href="contato.html" class="mobile-nav-link">Contato</a>
+  <div style="margin-top:24px"><a href="consulta.html" class="btn btn-gold" style="width:100%;justify-content:center">Agendar Consulta</a></div>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-label fade-in">
+        <span class="hero-label-line"></span>
+        Advocacia Premium Brasileira
+        <span class="hero-label-line"></span>
+      </div>
+      <h1 class="fade-up">
+        Defendemos Seus<br><em>Direitos</em> com<br>Excelência Jurídica
+      </h1>
+      <p class="hero-sub fade-up">Mais de 15 anos protegendo os interesses de clientes em todo o Brasil. Estratégia jurídica de alto nível para resultados concretos e seguros.</p>
+      <div class="hero-actions fade-up">
+        <a href="consulta.html" class="btn btn-gold btn-lg">Agendar Consulta Jurídica</a>
+        <a href="sobre.html" class="btn btn-ghost btn-lg">Conheça o Escritório</a>
+      </div>
+      <div class="hero-stats fade-up">
+        <div>
+          <div class="hero-stat-num" data-target="15" data-suffix="+">0</div>
+          <div class="hero-stat-label">Anos de Atuação</div>
+        </div>
+        <div>
+          <div class="hero-stat-num" data-target="3200" data-suffix="+">0</div>
+          <div class="hero-stat-label">Casos Atendidos</div>
+        </div>
+        <div>
+          <div class="hero-stat-num" data-target="97" data-suffix="%">0</div>
+          <div class="hero-stat-label">Taxa de Êxito</div>
+        </div>
+        <div>
+          <div class="hero-stat-num" data-target="8">0</div>
+          <div class="hero-stat-label">Áreas de Atuação</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Rolar
+  </div>
+</section>
+
+<!-- ═══ STATS BAR ═══ -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-bar-inner stagger">
+      <div class="stat-item stagger-item">
+        <div class="stat-num" data-target="3200" data-suffix="+">0</div>
+        <div class="stat-label">Clientes Atendidos</div>
+      </div>
+      <div class="stat-item stagger-item">
+        <div class="stat-num" data-target="15" data-suffix="+ Anos">0</div>
+        <div class="stat-label">De Experiência</div>
+      </div>
+      <div class="stat-item stagger-item">
+        <div class="stat-num" data-target="97" data-suffix="%">0</div>
+        <div class="stat-label">Taxa de Êxito</div>
+      </div>
+      <div class="stat-item stagger-item">
+        <div class="stat-num" data-target="8">0</div>
+        <div class="stat-label">Áreas Jurídicas</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ SOBRE O ESCRITÓRIO ═══ -->
+<section class="section" id="sobre" style="background:var(--black-alt)">
+  <div class="container">
+    <div class="grid-2" style="gap:80px;align-items:center">
+      <div class="fade-up">
+        <div class="section-label">O Escritório</div>
+        <h2 class="section-title">Tradição Jurídica e Inovação que Geram Resultados</h2>
+        <div class="gold-line"></div>
+        <p style="margin-bottom:20px">A <strong style="color:var(--white)">Mantovisk Associação de Advogados</strong> foi fundada com um propósito claro: oferecer advocacia de alto padrão, acessível e eficiente, para pessoas físicas e empresas em todo o Brasil.</p>
+        <p style="margin-bottom:32px">Nossa equipe multidisciplinar combina profundo conhecimento técnico com uma visão estratégica moderna, garantindo que cada cliente receba atenção personalizada e as melhores soluções jurídicas disponíveis.</p>
+        <div class="diff-list">
+          <div class="diff-item">
+            <span class="diff-check"><i data-lucide="check-circle"></i></span>
+            <div>
+              <h5>Atendimento Personalizado</h5>
+              <p>Cada caso é tratado de forma única, com dedicação total à sua situação específica.</p>
+            </div>
+          </div>
+          <div class="diff-item">
+            <span class="diff-check"><i data-lucide="check-circle"></i></span>
+            <div>
+              <h5>Transparência Total</h5>
+              <p>Você acompanha cada etapa do processo com comunicação clara e objetiva.</p>
+            </div>
+          </div>
+          <div class="diff-item">
+            <span class="diff-check"><i data-lucide="check-circle"></i></span>
+            <div>
+              <h5>Resultados Comprovados</h5>
+              <p>Mais de 3.200 casos tratados com 97% de taxa de êxito em 15 anos.</p>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:36px">
+          <a href="sobre.html" class="btn btn-outline">Conheça Nossa História</a>
+        </div>
+      </div>
+      <div class="fade-up" style="position:relative">
+        <div class="about-img-wrap" style="aspect-ratio:4/5">
+          <img src="assets/escritorio.jpeg" alt="Escritório Mantovisk" class="about-img">
+        </div>
+        <div class="about-accent"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ÁREAS DE ATUAÇÃO ═══ -->
+<section class="section" id="areas">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <div class="section-label">Expertise Jurídica</div>
+      <h2 class="section-title">Nossas Áreas de Atuação</h2>
+      <div class="gold-line center"></div>
+      <p class="section-subtitle">Cobertura completa do direito brasileiro com especialistas em cada área</p>
+    </div>
+    <div class="grid-4 stagger">
+      <a href="areas/trabalhista.html" class="area-card stagger-item">
+        <div class="icon-wrap"><i data-lucide="scale"></i></div>
+        <h4>Direito Trabalhista</h4>
+        <p>Rescisões indevidas, horas extras, assédio moral, FGTS, verbas rescisórias e direitos do trabalhador.</p>
+        <div class="area-card-link">Saiba mais →</div>
+      </a>
+      <a href="areas/previdenciario.html" class="area-card stagger-item">
+        <div class="icon-wrap"><i data-lucide="landmark"></i></div>
+        <h4>Direito Previdenciário</h4>
+        <p>Aposentadoria, benefícios do INSS, revisão de pensão, auxílio-doença e planejamento previdenciário.</p>
+        <div class="area-card-link">Saiba mais →</div>
+      </a>
+      <a href="areas/civil.html" class="area-card stagger-item">
+        <div class="icon-wrap"><i data-lucide="gavel"></i></div>
+        <h4>Direito Civil</h4>
+        <p>Contratos, responsabilidade civil, indenizações, cobranças e questões patrimoniais gerais.</p>
+        <div class="area-card-link">Saiba mais →</div>
+      </a>
+      <a href="areas/empresarial.html" class="area-card stagger-item">
+        <div class="icon-wrap"><i data-lucide="briefcase"></i></div>
+        <h4>Direito Empresarial</h4>
+        <p>Abertura e dissolução de empresas, contratos empresariais, recuperação judicial e M&A.</p>
+        <div class="area-card-link">Saiba mais →</div>
+      </a>
+      <a href="areas/imobiliario.html" class="area-card stagger-item">
+        <div class="icon-wrap"><i data-lucide="home"></i></div>
+        <h4>Direito Imobiliário</h4>
+        <p>Compra e venda de imóveis, locação, usucapião, incorporações e disputas condominiais.</p>
+        <div class="area-card-link">Saiba mais →</div>
+      </a>
+      <a href="areas/consumidor.html" class="area-card stagger-item">
+        <div class="icon-wrap"><i data-lucide="shield-check"></i></div>
+        <h4>Direito do Consumidor</h4>
+        <p>Lesões ao consumidor, práticas abusivas, produtos defeituosos e danos morais.</p>
+        <div class="area-card-link">Saiba mais →</div>
+      </a>
+      <a href="areas/familia.html" class="area-card stagger-item">
+        <div class="icon-wrap"><i data-lucide="users"></i></div>
+        <h4>Direito de Família</h4>
+        <p>Divórcio, partilha de bens, guarda de filhos, pensão alimentícia e inventários.</p>
+        <div class="area-card-link">Saiba mais →</div>
+      </a>
+      <a href="areas/criminal.html" class="area-card stagger-item">
+        <div class="icon-wrap"><i data-lucide="swords"></i></div>
+        <h4>Direito Criminal</h4>
+        <p>Defesa criminal, habeas corpus, revisão criminal e acompanhamento de inquéritos.</p>
+        <div class="area-card-link">Saiba mais →</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ RESULTADOS ═══ -->
+<section class="section" style="background:linear-gradient(135deg,#0a0a0a,#1a1510)">
+  <div class="container">
+    <div class="grid-2" style="gap:80px;align-items:center">
+      <div class="fade-up">
+        <div class="section-label">Nossos Resultados</div>
+        <h2 class="section-title">Histórico de Êxito Comprovado</h2>
+        <div class="gold-line"></div>
+        <p style="margin-bottom:40px">Nossa trajetória é construída por resultados concretos. Cada número representa uma pessoa ou empresa que teve seus direitos protegidos com competência e dedicação.</p>
+        <div class="result-item">
+          <span class="result-icon"><i data-lucide="award"></i></span>
+          <div>
+            <div class="result-title">Trabalhista — R$ 4.2MM recuperados em 2024</div>
+            <div class="result-desc">Mais de R$ 4,2 milhões em verbas rescisórias e horas extras obtidos para nossos clientes apenas no último ano.</div>
+          </div>
+        </div>
+        <div class="result-item">
+          <span class="result-icon"><i data-lucide="award"></i></span>
+          <div>
+            <div class="result-title">Previdenciário — 450+ aposentadorias conquistadas</div>
+            <div class="result-desc">Mais de 450 pedidos de aposentadoria e benefícios do INSS aprovados ou revisados com sucesso.</div>
+          </div>
+        </div>
+        <div class="result-item">
+          <span class="result-icon"><i data-lucide="award"></i></span>
+          <div>
+            <div class="result-title">Civil — 98% dos contratos contestados resolvidos</div>
+            <div class="result-desc">Altíssima taxa de resolução em disputas contratuais e indenizatórias.</div>
+          </div>
+        </div>
+        <div style="margin-top:36px">
+          <a href="resultados.html" class="btn btn-outline">Ver Todos os Resultados</a>
+        </div>
+      </div>
+      <div class="stagger" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <div class="card card-gold-border stagger-item" style="text-align:center">
+          <div class="stat-num" data-target="4.2" data-suffix="MM+" style="font-size:2rem;margin-bottom:8px">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Recuperados<br>em 2024 (R$)</div>
+        </div>
+        <div class="card card-gold-border stagger-item" style="text-align:center">
+          <div class="stat-num" data-target="450" data-suffix="+" style="font-size:2rem;margin-bottom:8px">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Aposentadorias<br>Conquistadas</div>
+        </div>
+        <div class="card card-gold-border stagger-item" style="text-align:center">
+          <div class="stat-num" data-target="3200" data-suffix="+" style="font-size:2rem;margin-bottom:8px">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Casos<br>Resolvidos</div>
+        </div>
+        <div class="card card-gold-border stagger-item" style="text-align:center">
+          <div class="stat-num" data-target="97" data-suffix="%" style="font-size:2rem;margin-bottom:8px">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Taxa de<br>Êxito Global</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DEPOIMENTOS ═══ -->
+<section class="section" id="depoimentos" style="background:var(--black)">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <div class="section-label">Depoimentos</div>
+      <h2 class="section-title">O que Nossos Clientes Dizem</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="testimonials-wrap fade-up">
+      <div class="testimonials-slider">
+        <div class="testimonials-track">
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+            </div>
+              <p class="testimonial-text">"A Mantovisk resolveu meu processo trabalhista em tempo recorde. Recebi todas as verbas rescisórias que me eram devidas, mais horas extras que não imaginava ter direito. Atendimento impecável e sempre transparente."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">CR</div>
+                <div>
+                  <div class="author-name">Carlos Roberto Souza</div>
+                  <div class="author-desc">Cliente — Direito Trabalhista</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+            </div>
+              <p class="testimonial-text">"Após anos tentando minha aposentadoria, a Mantovisk conseguiu em poucos meses o que parecia impossível. A equipe é extremamente competente e me manteve informada em cada etapa. Recomendo sem hesitar."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">MP</div>
+                <div>
+                  <div class="author-name">Maria do Perpétuo Socorro</div>
+                  <div class="author-desc">Cliente — Direito Previdenciário</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+            </div>
+              <p class="testimonial-text">"Precisei de ajuda em um contrato empresarial complicado e a Mantovisk foi excepcional. Estratégia jurídica impecável, profissionalismo superior e resultado muito além do esperado. São verdadeiros parceiros de negócios."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">FA</div>
+                <div>
+                  <div class="author-name">Fernando Augusto Lima</div>
+                  <div class="author-desc">Empresário — Direito Empresarial</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+              <i data-lucide="star" class="fill-gold"></i>
+            </div>
+              <p class="testimonial-text">"Meu divórcio foi um momento muito difícil. A Mantovisk me deu suporte jurídico e emocional, resolvendo tudo com sensibilidade e competência. Guarda dos filhos e pensão foram resolvidos de forma justa para todos."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">AC</div>
+                <div>
+                  <div class="author-name">Ana Cristina Mendes</div>
+                  <div class="author-desc">Cliente — Direito de Família</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn slider-prev">←</button>
+        <div class="slider-dots">
+          <div class="slider-dot active"></div>
+          <div class="slider-dot"></div>
+          <div class="slider-dot"></div>
+          <div class="slider-dot"></div>
+        </div>
+        <button class="slider-btn slider-next">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROCESSO DE ATENDIMENTO ═══ -->
+<section class="section" style="background:var(--black-alt)">
+  <div class="container">
+    <div class="grid-2" style="gap:80px;align-items:start">
+      <div class="fade-up">
+        <div class="section-label">Como Funciona</div>
+        <h2 class="section-title">Seu Processo Jurídico em 4 Passos</h2>
+        <div class="gold-line"></div>
+        <p>Simplificamos a complexidade jurídica para que você possa focar no que importa, enquanto cuidamos de cada detalhe legal com máxima eficiência.</p>
+      </div>
+      <div class="process-list fade-up">
+        <div class="process-item">
+          <div class="process-num">01</div>
+          <div class="process-body">
+            <h4>Consulta Inicial</h4>
+            <p>Você agenda uma consulta e nossa equipe realiza uma análise completa do seu caso, identificando os melhores caminhos jurídicos disponíveis.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">02</div>
+          <div class="process-body">
+            <h4>Estratégia Personalizada</h4>
+            <p>Desenvolvemos uma estratégia jurídica sob medida para sua situação, com metas claras e cronograma definido para cada etapa.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">03</div>
+          <div class="process-body">
+            <h4>Acompanhamento Contínuo</h4>
+            <p>Você é informado sobre cada movimentação processual, com relatórios periódicos e acesso direto aos advogados responsáveis.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">04</div>
+          <div class="process-body">
+            <h4>Resultado e Execução</h4>
+            <p>Obtemos o melhor resultado possível e garantimos que a decisão seja devidamente executada e seus direitos plenamente assegurados.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EQUIPE ═══ -->
+<section class="section" id="equipe" style="background:var(--black)">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <div class="section-label">Nossa Equipe</div>
+      <h2 class="section-title">Advogados que Defendem Você</h2>
+      <div class="gold-line center"></div>
+      <p class="section-subtitle">Profissionais altamente qualificados com especialização em suas áreas de atuação</p>
+    </div>
+    <div class="team-grid stagger">
+      <div class="team-card stagger-item">
+        <div class="team-photo">
+          <img src="assets/ricardo.jpeg" alt="Dr. Ricardo Mantovisk" class="team-portrait">
+        </div>
+        <div class="team-info">
+          <h4>Dr. Ricardo Mantovisk</h4>
+          <div class="team-area">Sócio Fundador</div>
+          <div class="team-oab">OAB/AM 12.345</div>
+          <p class="team-bio">Especialista em Direito Trabalhista e Empresarial. Mestre em Direito do Trabalho pela USP com 18 anos de experiência.</p>
+        </div>
+      </div>
+      <div class="team-card stagger-item">
+        <div class="team-photo">
+          <img src="assets/camila.jpeg" alt="Dra. Camila Costa" class="team-portrait">
+        </div>
+        <div class="team-info">
+          <h4>Dra. Camila Costa</h4>
+          <div class="team-area">Sócia — Direito de Família</div>
+          <div class="team-oab">OAB/AM 23.456</div>
+          <p class="team-bio">Referência em Direito de Família e Sucessões. Especialista em mediação e resolução de conflitos familiares.</p>
+        </div>
+      </div>
+      <div class="team-card stagger-item">
+        <div class="team-photo">
+          <img src="assets/bruno.jpeg" alt="Dr. Bruno Ferreira" class="team-portrait">
+        </div>
+        <div class="team-info">
+          <h4>Dr. Bruno Ferreira</h4>
+          <div class="team-area">Advogado — Previdenciário</div>
+          <div class="team-oab">OAB/AM 34.567</div>
+          <p class="team-bio">Especialista em Direito Previdenciário com mais de 12 anos ajudando clientes a conquistar seus benefícios junto ao INSS.</p>
+        </div>
+      </div>
+      <div class="team-card stagger-item">
+        <div class="team-photo">
+          <img src="assets/luisa.jpeg" alt="Dra. Luísa Almeida" class="team-portrait">
+        </div>
+        <div class="team-info">
+          <h4>Dra. Luísa Almeida</h4>
+          <div class="team-area">Advogada — Consumidor</div>
+          <div class="team-oab">OAB/AM 45.678</div>
+          <p class="team-bio">Focada na defesa dos direitos do consumidor e responsabilidade civil. Pós-graduada em Direito Digital.</p>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:48px" class="fade-up">
+      <a href="equipe.html" class="btn btn-outline">Conheça Toda a Equipe</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BLOG ═══ -->
+<section class="section" style="background:var(--black-alt)">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <div class="section-label">Blog Jurídico</div>
+      <h2 class="section-title">Conteúdo Jurídico Especializado</h2>
+      <div class="gold-line center"></div>
+      <p class="section-subtitle">Informação jurídica acessível para você conhecer seus direitos</p>
+    </div>
+    <div class="grid-3 stagger">
+      <a href="blog.html" class="blog-card stagger-item">
+        <div class="blog-card-img"><i data-lucide="file-text"></i></div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-category">Trabalhista</span><span class="blog-date">15 Fev 2025</span></div>
+          <h4>Quais são os direitos do trabalhador demitido sem justa causa?</h4>
+          <p>Saiba tudo sobre FGTS, aviso prévio, seguro-desemprego e todas as verbas rescisórias a que você tem direito ao ser demitido.</p>
+          <div class="blog-card-link">Ler artigo →</div>
+        </div>
+      </a>
+      <a href="blog.html" class="blog-card stagger-item">
+        <div class="blog-card-img"><i data-lucide="users"></i></div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-category">Família</span><span class="blog-date">10 Fev 2025</span></div>
+          <h4>Como funciona a pensão alimentícia e como calculá-la?</h4>
+          <p>Entenda como é calculada a pensão alimentícia, como solicitar revisão e o que fazer em caso de descumprimento.</p>
+          <div class="blog-card-link">Ler artigo →</div>
+        </div>
+      </a>
+      <a href="blog.html" class="blog-card stagger-item">
+        <div class="blog-card-img"><i data-lucide="landmark"></i></div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-category">Previdenciário</span><span class="blog-date">05 Fev 2025</span></div>
+          <h4>Guia completo para aposentadoria no Brasil em 2025</h4>
+          <p>Tudo sobre as regras da Reforma da Previdência, pontos necessários e como planejar sua aposentadoria da forma mais vantajosa.</p>
+          <div class="blog-card-link">Ler artigo →</div>
+        </div>
+      </a>
+    </div>
+    <div style="text-align:center;margin-top:48px" class="fade-up">
+      <a href="blog.html" class="btn btn-outline">Ver Todos os Artigos</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA FINAL ═══ -->
+<section class="cta-section section">
+  <div class="container">
+    <div class="section-label fade-up" style="justify-content:center">Agende Agora</div>
+    <h2 class="fade-up">Seu Caso Merece a Melhor Defesa</h2>
+    <p class="fade-up">Agende uma consulta jurídica e descubra como a Mantovisk pode resolver sua situação com excelência, rapidez e transparência.</p>
+    <div class="fade-up" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+      <a href="consulta.html" class="btn btn-gold btn-lg">Agendar Consulta Gratuita</a>
+      <a href="https://wa.me/5592999999999" class="btn btn-lg wa-btn" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="width:1.25em;height:1.25em;fill:currentColor;vertical-align:-0.125em;margin-right:8px;"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-117zm-157 338.7c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.4-8.6-44.6-27.5-16.5-14.7-27.6-32.8-30.8-38.4-3.2-5.6-.3-8.6 2.5-11.4 2.5-2.5 5.5-6.5 8.3-9.8 2.8-3.2 3.7-5.5 5.5-9.2 1.9-3.7.9-7-.5-9.8-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.8 23.5 9.2 31.5 11.8 13.3 4.2 25.4 3.6 35 2.2 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> Falar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="brand-icon"><i data-lucide="scale"></i></div>
+          <div class="brand-text"><span class="brand-name">Mantovisk</span><span class="brand-subtitle">Associação de Advogados</span></div>
+        </div>
+        <p class="footer-desc">Advocacia premium com excelência, transparência e resultados comprovados. Defendemos seus direitos com a seriedade que você merece.</p>
+                <div class="footer-social">
+          <a href="#" class="social-btn instagram" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" class="social-btn linkedin" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="#" class="social-btn facebook" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" class="social-btn youtube" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>O Escritório</h5>
+        <div class="footer-links">
+          <a href="sobre.html">Sobre Nós</a>
+          <a href="equipe.html">Nossa Equipe</a>
+          <a href="resultados.html">Resultados</a>
+          <a href="blog.html">Blog Jurídico</a>
+          <a href="contato.html">Contato</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Áreas Jurídicas</h5>
+        <div class="footer-links">
+          <a href="areas/trabalhista.html">Direito Trabalhista</a>
+          <a href="areas/previdenciario.html">Direito Previdenciário</a>
+          <a href="areas/civil.html">Direito Civil</a>
+          <a href="areas/empresarial.html">Direito Empresarial</a>
+          <a href="areas/imobiliario.html">Direito Imobiliário</a>
+          <a href="areas/consumidor.html">Direito do Consumidor</a>
+          <a href="areas/familia.html">Direito de Família</a>
+          <a href="areas/criminal.html">Direito Criminal</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <div class="footer-contact">
+          <div class="contact-item"><span class="contact-item-icon"><i data-lucide="map-pin" style="width:16px;height:16px"></i></span><span class="contact-item-text">Av. Djalma Batista, 1000 — Sala 1201<br>Manaus, AM — 69050-010</span></div>
+          <div class="contact-item"><span class="contact-item-icon"><i data-lucide="phone" style="width:16px;height:16px"></i></span><span class="contact-item-text">(92) 9 9999-9999</span></div>
+          <div class="contact-item"><span class="contact-item-icon"><i data-lucide="mail" style="width:16px;height:16px"></i></span><span class="contact-item-text">contato@mantovisk.adv.br</span></div>
+          <div class="contact-item"><span class="contact-item-icon"><i data-lucide="clock" style="width:16px;height:16px"></i></span><span class="contact-item-text">Seg–Sex: 8h às 18h</span></div>
+        </div>
+      </div>
+    </div>
+    <hr class="divider">
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Mantovisk Associação de Advogados. Todos os direitos reservados.</p>
+      <p class="footer-oab">OAB/AM — Registro n.º 12.345 | Publicidade em conformidade com o Provimento nº 94/2000 do CFAB</p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+<script src="js/main.js"></script>
+<script src="js/forms.js"></script>
+<script>
+  lucide.createIcons();
+</script>
+</body>
+</html>
